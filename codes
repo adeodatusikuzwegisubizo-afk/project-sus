@@ -1,0 +1,740 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover biodiversity, explore nature and learn how to protect our planet.">
+    <title>BioNature | Explore. Protect. Preserve.</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- NAVIGATION -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">🌿 BioNature</a>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#biodiversity">Biodiversity</a></li>
+                <li><a href="#conservation">Conservation</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#contact" class="nav-button">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">WELCOME TO THE WORLD OF NATURE</span>
+                <h1>Discover the Beauty of <span>Biodiversity</span></h1>
+                <p>
+                    Explore the incredible diversity of life on Earth.
+                    Learn, appreciate and take action to protect the
+                    natural world for future generations.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#about" class="btn btn-primary">Explore Nature →</a>
+                    <a href="#conservation" class="btn btn-outline">Protect Our Planet</a>
+                </div>
+            </div>
+
+            <div class="hero-note">
+                <span>🌍</span>
+                <div>
+                    <strong>One Planet. Millions of Species.</strong>
+                    <p>Every living thing matters.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- INTRODUCTION -->
+        <section class="about section" id="about">
+            <div class="about-image">
+                <img
+                    src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=900"
+                    alt="Beautiful green forest"
+                >
+                <div class="image-label">Nature is our greatest treasure 🌱</div>
+            </div>
+
+            <div class="about-content">
+                <span class="eyebrow">WHO WE ARE</span>
+                <h2>Nature is the Foundation of Life</h2>
+                <p>
+                    Biodiversity refers to the variety of life on Earth,
+                    including plants, animals, microorganisms and the
+                    ecosystems in which they live.
+                </p>
+                <p>
+                    Every organism plays an important role in maintaining
+                    the balance of nature. Protecting biodiversity means
+                    protecting our future.
+                </p>
+                <a href="#biodiversity" class="text-link">Discover biodiversity →</a>
+            </div>
+        </section>
+
+        <!-- BIODIVERSITY -->
+        <section class="biodiversity section" id="biodiversity">
+            <div class="section-heading">
+                <span class="eyebrow">EXPLORE THE NATURAL WORLD</span>
+                <h2>The Wonders of Biodiversity</h2>
+                <p>Discover the different forms of life that make our planet extraordinary.</p>
+            </div>
+
+            <div class="cards">
+                <article class="nature-card">
+                    <img src="https://images.unsplash.com/photo-1472396961693-142e6e269027?w=700" alt="Wild deer in nature">
+                    <div class="card-content">
+                        <span class="card-number">01</span>
+                        <h3>Wildlife</h3>
+                        <p>Animals are essential to ecosystems, helping maintain ecological balance.</p>
+                    </div>
+                </article>
+
+                <article class="nature-card">
+                    <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=700" alt="Green forest">
+                    <div class="card-content">
+                        <span class="card-number">02</span>
+                        <h3>Forests</h3>
+                        <p>Forests provide oxygen, shelter, food and homes for countless species.</p>
+                    </div>
+                </article>
+
+                <article class="nature-card">
+                    <img src="https://images.unsplash.com/photo-1497250681960-ef046c08a56e?w=700" alt="Beautiful green plants">
+                    <div class="card-content">
+                        <span class="card-number">03</span>
+                        <h3>Plant Life</h3>
+                        <p>Plants support life by producing oxygen and providing food and habitats.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- CONSERVATION -->
+        <section class="conservation" id="conservation">
+            <div class="conservation-content">
+                <span class="eyebrow">OUR PLANET NEEDS US</span>
+                <h2>Protect Nature. Preserve Our Future.</h2>
+                <p>
+                    Climate change, deforestation, pollution and habitat
+                    destruction threaten biodiversity. Together, we can
+                    make a difference through responsible actions.
+                </p>
+
+                <div class="action-list">
+                    <div>🌳 <span>Plant and protect trees</span></div>
+                    <div>♻️ <span>Reduce waste and pollution</span></div>
+                    <div>🐘 <span>Protect endangered species</span></div>
+                    <div>💧 <span>Conserve water resources</span></div>
+                </div>
+
+                <a href="#contact" class="btn btn-primary">Join the Movement →</a>
+            </div>
+        </section>
+
+        <!-- GALLERY -->
+        <section class="gallery section" id="gallery">
+            <div class="section-heading">
+                <span class="eyebrow">A VISUAL JOURNEY</span>
+                <h2>Nature Through Our Eyes</h2>
+                <p>Take a moment to appreciate the beauty of our planet.</p>
+            </div>
+
+            <div class="gallery-grid">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Mountain landscape">
+                <img src="https://images.unsplash.com/photo-1511497584788-876760111969?w=800" alt="Sunlight in forest">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Sunrise over nature">
+                <img src="https://images.unsplash.com/photo-1433086966358-54859d0ed716?w=800" alt="Waterfall">
+                <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?w=800" alt="Green landscape">
+            </div>
+        </section>
+
+        <!-- CALL TO ACTION -->
+        <section class="cta">
+            <span class="eyebrow">BE PART OF THE CHANGE</span>
+            <h2>Small Actions Can Create a Greener Future.</h2>
+            <p>Our planet is worth protecting. Start making a difference today.</p>
+            <a href="#contact" class="btn btn-light">Get Involved →</a>
+        </section>
+
+        <!-- CONTACT -->
+        <section class="contact section" id="contact">
+            <div class="section-heading">
+                <span class="eyebrow">LET'S CONNECT</span>
+                <h2>Get in Touch</h2>
+                <p>Have a question or an idea about protecting nature? We'd love to hear from you.</p>
+            </div>
+
+            <form id="contact-form" class="contact-form">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <input type="text" placeholder="Subject" required>
+                <textarea rows="5" placeholder="Write your message..." required></textarea>
+                <button type="submit" class="btn btn-primary">Send Message →</button>
+                <p id="form-message" aria-live="polite"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <a href="#home" class="logo">🌿 BioNature</a>
+        <p>Explore. Protect. Preserve.</p>
+        <p class="copyright">© <span id="year"></span> BioNature. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+/* GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #245c3a;
+    --dark-green: #143b29;
+    --light-green: #eaf2e8;
+    --cream: #faf9f3;
+    --text: #26352c;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif;
+    color: var(--text);
+    background: var(--cream);
+    line-height: 1.7;
+}
+
+h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+    line-height: 1.2;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    width: 100%;
+    object-fit: cover;
+}
+
+/* NAVIGATION */
+header {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background: rgba(250, 249, 243, 0.96);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    padding: 18px 5%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--green);
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 28px;
+}
+
+.nav-links a {
+    font-size: 14px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #76a66b;
+}
+
+.nav-links .nav-button {
+    background: var(--green);
+    color: white;
+    padding: 11px 20px;
+    border-radius: 30px;
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    cursor: pointer;
+    color: var(--green);
+}
+
+/* HERO */
+.hero {
+    min-height: 690px;
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding: 90px 10%;
+    color: white;
+    background:
+        linear-gradient(90deg, rgba(8,35,22,.88), rgba(8,35,22,.35)),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b?w=2000')
+        center/cover no-repeat;
+}
+
+.hero-content {
+    max-width: 720px;
+}
+
+.eyebrow {
+    display: inline-block;
+    color: #82ae78;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.hero h1 {
+    font-size: clamp(45px, 6vw, 76px);
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #a8d49b;
+}
+
+.hero-content > p {
+    font-size: 17px;
+    max-width: 590px;
+    color: #e4eee5;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 14px 25px;
+    border-radius: 30px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: translateY(-4px);
+}
+
+.btn-primary {
+    background: #78a96c;
+    color: white;
+}
+
+.btn-outline {
+    border: 1px solid white;
+    color: white;
+}
+
+.hero-note {
+    position: absolute;
+    bottom: 35px;
+    right: 7%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 17px 24px;
+    background: rgba(255,255,255,.14);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,.3);
+    border-radius: 12px;
+}
+
+.hero-note > span {
+    font-size: 30px;
+}
+
+.hero-note p {
+    font-size: 12px;
+    color: #e5eee5;
+}
+
+/* GENERAL SECTIONS */
+.section {
+    padding: 100px 8%;
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 650px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2,
+.about-content h2,
+.conservation h2 {
+    font-size: clamp(32px, 4vw, 48px);
+    color: var(--dark-green);
+    margin-bottom: 18px;
+}
+
+.section-heading p {
+    color: #718076;
+}
+
+/* ABOUT */
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.about-image {
+    position: relative;
+}
+
+.about-image img {
+    height: 480px;
+    border-radius: 12px;
+}
+
+.image-label {
+    position: absolute;
+    bottom: 20px;
+    left: 20px;
+    background: white;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.about-content p {
+    margin: 18px 0;
+    color: #6d796f;
+}
+
+.text-link {
+    display: inline-block;
+    margin-top: 15px;
+    color: var(--green);
+    font-weight: 700;
+}
+
+/* BIODIVERSITY CARDS */
+.biodiversity {
+    background: var(--light-green);
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.nature-card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: 0.35s;
+    box-shadow: 0 8px 25px rgba(30,60,40,.06);
+}
+
+.nature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(30,60,40,.13);
+}
+
+.nature-card img {
+    height: 250px;
+}
+
+.card-content {
+    padding: 28px;
+}
+
+.card-number {
+    color: #80a878;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-content h3 {
+    font-size: 26px;
+    color: var(--dark-green);
+    margin: 10px 0;
+}
+
+.card-content p {
+    color: #718076;
+    font-size: 14px;
+}
+
+/* CONSERVATION */
+.conservation {
+    padding: 110px 10%;
+    color: white;
+    background:
+        linear-gradient(rgba(13,49,31,.9), rgba(13,49,31,.9)),
+        url('https://images.unsplash.com/photo-1511497584788-876760111969?w=1800')
+        center/cover;
+}
+
+.conservation-content {
+    max-width: 750px;
+    margin: auto;
+}
+
+.conservation h2 {
+    color: white;
+}
+
+.conservation-content > p {
+    color: #d2e0d4;
+    margin: 20px 0 30px;
+}
+
+.action-list {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.action-list div {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    font-weight: 600;
+}
+
+/* GALLERY */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-auto-rows: 230px;
+    gap: 15px;
+}
+
+.gallery-grid img {
+    height: 100%;
+    border-radius: 10px;
+    transition: 0.4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.02);
+}
+
+.gallery-grid img:nth-child(1) {
+    grid-row: span 2;
+}
+
+.gallery-grid img:nth-child(4) {
+    grid-column: span 2;
+}
+
+/* CTA */
+.cta {
+    padding: 85px 8%;
+    background: var(--green);
+    color: white;
+    text-align: center;
+}
+
+.cta h2 {
+    font-size: clamp(30px, 4vw, 45px);
+    max-width: 750px;
+    margin: 0 auto 18px;
+}
+
+.cta p {
+    color: #d7e6d8;
+    margin-bottom: 28px;
+}
+
+.btn-light {
+    background: white;
+    color: var(--green);
+}
+
+/* CONTACT */
+.contact-form {
+    max-width: 650px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #dce5da;
+    background: white;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 14px;
+    outline: none;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    border-color: #78a96c;
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    align-self: flex-start;
+}
+
+#form-message {
+    color: var(--green);
+    font-weight: 600;
+}
+
+/* FOOTER */
+footer {
+    background: #102d20;
+    padding: 45px 20px;
+    text-align: center;
+    color: white;
+}
+
+footer .logo {
+    color: #a8d49b;
+}
+
+footer p {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #c2d4c5;
+}
+
+.copyright {
+    font-size: 12px;
+    opacity: .7;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 850px) {
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 72px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 25px;
+        flex-direction: column;
+        gap: 22px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .about {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .hero-note {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .hero {
+        min-height: 620px;
+        padding: 70px 7%;
+    }
+
+    .hero h1 {
+        font-size: 45px;
+    }
+
+    .section {
+        padding: 70px 6%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image img {
+        height: 330px;
+    }
+
+    .action-list {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-auto-rows: 160px;
+    }
+
+    .gallery-grid img:nth-child(1) {
+        grid-row: span 1;
+    }
+
+    .gallery-grid img:nth-child(4) {
+        grid-column: span 1;
+    }
+}
